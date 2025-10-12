@@ -1,0 +1,31 @@
+digraph G {
+node [style=filled fillcolor=yellow];
+"120"->"93";
+"120"->"140";
+"93"->"43";
+"null93r"[shape=point];
+"93"->"null93r";
+"43"->"22";
+"43"->"66";
+"22"->"0";
+"null22r"[shape=point];
+"22"->"null22r";
+"null0l"[shape=point];
+"0"->"null0l";
+"null0r"[shape=point];
+"0"->"null0r";
+"null66l"[shape=point];
+"66"->"null66l";
+"null66r"[shape=point];
+"66"->"null66r";
+"140"->"130";
+"null140r"[shape=point];
+"140"->"null140r";
+"null130l"[shape=point];
+"130"->"null130l";
+"130"->"135";
+"null135l"[shape=point];
+"135"->"null135l";
+"null135r"[shape=point];
+"135"->"null135r";
+}
