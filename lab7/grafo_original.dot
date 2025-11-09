@@ -1,0 +1,9 @@
+graph G {
+graph [rankdir=LR]
+node [style=filled fillcolor=springgreen];
+a -- b [label=1];
+a -- c [label=3];
+a -- d [label=4];
+b -- c [label=1];
+c -- d [label=1];
+}
