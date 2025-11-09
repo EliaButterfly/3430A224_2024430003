@@ -1,0 +1,7 @@
+digraph G {
+graph [rankdir=LR]
+node [style=filled fillcolor=yellow];
+a->b [label=4];
+a->c [label=11];
+b->c [label=6];
+}
